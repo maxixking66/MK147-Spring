@@ -1,10 +1,10 @@
 package ir.maktabsharif147.spring.services;
 
-public class AccountServiceLooseCoupling {
+public class AccountService {
 
     private final NotificationService notificationService;
 
-    public AccountServiceLooseCoupling(NotificationService notificationService) {
+    public AccountService(NotificationService notificationService) {
         this.notificationService = notificationService;
     }
 
