@@ -7,13 +7,9 @@ import org.springframework.stereotype.Component;
 @Component
 public class AccountService {
 
-    private NotificationService notificationService;
-
     @Autowired
     @Qualifier("emailService")
-    public void setNotificationService(NotificationService notificationService) {
-        this.notificationService = notificationService;
-    }
+    private NotificationService notificationService;
 
     public void deposit() {
         System.out.println("Deposit completed!!!");
