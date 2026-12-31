@@ -1,15 +1,17 @@
 package ir.maktabsharif147.spring.services;
 
-import com.github.javafaker.Faker;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
 
 @Component
 public class AccountService {
 
-    private final NotificationService notificationService;
+    private NotificationService notificationService;
 
-    public AccountService(@Qualifier("emailService") NotificationService notificationService, Faker faker) {
+    @Autowired
+    @Qualifier("emailService")
+    public void setNotificationService(NotificationService notificationService) {
         this.notificationService = notificationService;
     }
 
