@@ -1,5 +1,8 @@
 package ir.maktabsharif147.spring.services;
 
+import org.springframework.stereotype.Component;
+
+@Component
 public class AccountService {
 
     private final NotificationService notificationService;
